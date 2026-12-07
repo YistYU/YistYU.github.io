@@ -17,11 +17,14 @@ Before moving to Switzerland, I earned my Bachelor of Science degree with First 
   <span style="color:darkred; font-weight:bold;">I dedicate 2-3 hours weekly to mentoring female students in my fields.</span> If you'd like someone to discuss your project or future academic plans with, feel free to reach out. TOGETHER WE RISE!
 </p>
 
-[Download CV here (Last update: June, 2026)](https://YistYU.github.io/files/CV.pdf)
+[Download CV here (Last update: December, 2026)](https://YistYU.github.io/files/CV.pdf)
 
 ## News
-- **June 2026**: Thrilled to begin my data science internship at **Johnson & Johnson** in Zug, Switzerland!
-- **May 2026**: Our work **LUNA** has been accepted in principle at **Nature Methods**! Stay tuned for the paper.
+- **December 2026**: **LUNA** is now published in **Nature Methods**! Check out [Tissue reconstruction with generative AI](https://doi.org/10.1038/s41592-026-03332-2), the [project page](https://brbiclab.epfl.ch/projects/luna/), and the [EPFL news story](https://actu.epfl.ch/news/can-ai-unlock-the-secrets-of-how-cells-organize-th/).
+- **October 2026**: Our short paper **Hitting the Right Targets: Simple Pseudobulk Predictors for Chemical Perturbation Prediction** is accepted at the **NeurIPS 2026 AI4DD Workshop**! Check the paper [here](https://openreview.net/forum?id=7nHcLgOaX5).
+- **August 2026**: Named runner-up for the **Jeffrey Hubbell and Melody Swartz Young Bioengineer Award** (IBI, EPFL)!
+- **July 2026**: Honored to receive the **EPFL AI Center PhD Fellowship**!
+- **June 2026**: Thrilled to begin my research scientist internship in AI for drug discovery at **Johnson & Johnson Innovative Medicine** in Zug, Switzerland!
 - **May 2026**: **SCMBench** is now published in **Nature Communications**! We started the project around three years ago, the summer before I joined my PhD program. Now it's finally there! Check the paper [here](https://www.nature.com/articles/s41467-026-72570-x). 
 - **December 2025**: Invited to give a talk at **ImmGenMaps**, Harvard Medical School, Boston.
 - **September 2025**: Began my role as the President for Women+ in IC at EPFL! 
